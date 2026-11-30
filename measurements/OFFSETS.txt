@@ -3,3 +3,9 @@ x = +15,35
 y = +27,4
 z = +3,75 (really close to bed surface!!)
 
+
+
+BLTouch offsets according to extruder and spindle:
+x = 40,222 (55,572-15,35)
+y = 27,4
+z = 
